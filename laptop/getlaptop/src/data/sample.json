@@ -1,0 +1,25 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Get Your Free Government Laptop",
+      "description": "Apply now to receive a free laptop provided by the government for educational purposes.",
+      "image": "https://example.com/image1.jpg",
+      "link": "https://example.com/apply1"
+    },
+    {
+      "id": 2,
+      "title": "Laptop Distribution Program",
+      "description": "Join the initiative to help students get the resources they need for online learning.",
+      "image": "https://example.com/image2.jpg",
+      "link": "https://example.com/apply2"
+    },
+    {
+      "id": 3,
+      "title": "Eligibility Criteria",
+      "description": "Learn about the eligibility criteria for receiving a free laptop.",
+      "image": "https://example.com/image3.jpg",
+      "link": "https://example.com/apply3"
+    }
+  ]
+}
